@@ -10,6 +10,7 @@ top: 996
 ----
 
 ## Conference Organization
+* Ethics Chair: ACML 2026.
 * Special Session Chair: [Integrating Large Language Models and Knowledge Graphs](https://ijcnn-2026-kg-llm.github.io/), IJCNN 2026.
 
 ## Conference Reviewer
