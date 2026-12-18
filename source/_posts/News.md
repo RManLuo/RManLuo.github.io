@@ -9,7 +9,7 @@ top: 998
 # News
 ----
 
-* <font color=red>[Paper]:</font> Four of our papers have been accepted to ICLR 2027: [HyperReCo](https://openreview.net/forum?id=r4Kz9ZLe05), [KnowledgeClaw](https://openreview.net/forum?id=Fj1JACpMeM), [E³-Orch](https://openreview.net/forum?id=9AJ5zK2BI8), and [Stochastic Teacher Intervention](https://openreview.net/forum?id=jP1CaRJ03z). (Dec., 2026)
+* <font color=red>[Paper]:</font> Our work accepted to ICLR 2027 includes [HyperReCo](https://openreview.net/forum?id=r4Kz9ZLe05), [KnowledgeClaw](https://openreview.net/forum?id=Fj1JACpMeM), [E³-Orch](https://openreview.net/forum?id=9AJ5zK2BI8), and [Stochastic Teacher Intervention](https://openreview.net/forum?id=jP1CaRJ03z). (Dec., 2026)
 * <font color=orange>[Award]:</font> I am honored to be named as [Australia’s Top 250 Researchers in Data Mining & Analysis (2027)](https://www.theaustralian.com.au/special-reports/research-magazine/welcome-to-the-2027-research-magazine/news-story/55705d0183460e738ba029c2cfa3bf50) by The Australian’s 2027 Research magazine. (Nov., 2026)
 * <font color=orange>[Award]:</font> I am honored to receive the [2027 CORE Award for the Australasian Distinguished Doctoral Dissertation](https://www.core.edu.au/awards). (Oct., 2026)
 * <font color=orange>[Award]:</font> I have received research support through OpenAI’s [ChatGPT for Academic Researchers](https://openai.com/index/chatgpt-for-academic-researchers/) program. (Oct., 2026)
