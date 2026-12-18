@@ -14,13 +14,11 @@ top: 997
 
 * **[E³-Orch: Towards Effective, Efficient, and Extensible Agentic Orchestration with Reinforcement Learning](https://arxiv.org/abs/2608.04588)**   
   Junnan Liu, **Linhao Luo**, Thuy-Trang Vu, Gholamreza Haffari   
-  ICLR 2027 (Core A*).   
-  [\[OpenReview\]](https://openreview.net/forum?id=9AJ5zK2BI8)
+  ICLR 2027 (Core A*).
 
 * **[Stochastic Teacher Intervention for Agentic On-Policy Distillation](https://arxiv.org/abs/2610.10878)**   
   Junnan Liu, **Linhao Luo**, Zhijun Chen, Qianren Mao, Thuy-Trang Vu, Gholamreza Haffari   
-  ICLR 2027 (Core A*).   
-  [\[OpenReview\]](https://openreview.net/forum?id=jP1CaRJ03z)
+  ICLR 2027 (Core A*).
 
 * **[AIPO: Learning to Reason from Active Interaction](https://arxiv.org/abs/2605.08401)**   
   Junnan Liu, **Linhao Luo**, Thuy-Trang Vu, Gholamreza Haffari   
@@ -61,13 +59,11 @@ top: 997
 
 * **[HyperReCo: Retrieving and Connecting Evidence with Hypergraph Neural Networks for LLM Multi-hop Reasoning](https://arxiv.org/abs/2609.32327)**   
   Zicheng Zhao, **Linhao Luo**, Junnan Dong, Haoran Luo, Xiaoli Li, Shirui Pan, Chen Gong   
-  ICLR 2027 (Core A*).   
-  [\[OpenReview\]](https://openreview.net/forum?id=r4Kz9ZLe05)
+  ICLR 2027 (Core A*).
 
 * **[KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs](https://arxiv.org/abs/2611.24294)**   
   Haoran Luo, Jiapu Wang, **Linhao Luo**, Luu Anh Tuan   
-  ICLR 2027 (Core A*).   
-  [\[OpenReview\]](https://openreview.net/forum?id=Fj1JACpMeM)
+  ICLR 2027 (Core A*).
 
 * **[G-reasoner: Foundation Models for Unified Reasoning over Graph-structured Knowledge](https://arxiv.org/abs/2509.24276)**   
   **Linhao Luo**, Zicheng Zhao, Junnan Liu, Zhangchi Qiu, Junnan Dong, Serge Panev, Chen Gong, Thuy-Trang Vu, Gholamreza Haffari, Dinh Phung, Alan Wee-Chung Liew, Shirui Pan   
