@@ -43,18 +43,6 @@ top: 997
   NeurIPS 2026 (CCF-A, Core A*).   
   [\[Code\]](https://github.com/RManLuo/MATO)
 
-* **[TriAlign: Towards Universal Truth Consistency in Personalized LLM Alignment](https://aclanthology.org/2026.emnlp-main.2640/)**   
-  Thi-Nhung Nguyen, **Linhao Luo**, Rollin Omari, Junae Kim, Thuy-Trang Vu, Dinh Phung   
-  EMNLP 2026 (CCF-B, Core A*).
-
-* **[A Responsibility-Centered Coordination Mechanism for Decentralized Multi-Agent Systems](https://arxiv.org/abs/2610.21243)**   
-  Thi-Nhung Nguyen, Viet-Thanh Pham, **Linhao Luo**, Thuy-Trang Vu, Dinh Phung   
-  arXiv preprint, 2026.
-
-* **[The Social Cost of Intelligence: Emergence, Propagation, and Amplification of Stereotypical Bias in Multi-Agent Systems](https://aclanthology.org/2026.findings-aacl.68/)**   
-  Thi-Nhung Nguyen, **Linhao Luo**, Amardeep Kaur, Rollin Omari, Tamas Abraham, Junae Kim, Thuy-Trang Vu, Dinh Phung   
-  Findings of AACL-IJCNLP 2026.
-
 ## Knowledge Graph+LLM
 
 * **[HyperReCo: Retrieving and Connecting Evidence with Hypergraph Neural Networks for LLM Multi-hop Reasoning](https://arxiv.org/abs/2609.32327)**   
